@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हिंदी GK & GS क्विज़ दर्शक (स्ट्रीम रेडी)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Font and Body Styling */
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        /* Custom Aspect Ratio Container (2:1 or 16:8) */
+        .aspect-2-1 {
+            width: 90vw;
+            max-width: 1280px;
+            aspect-ratio: 2 / 1;
+            height: auto;
+            min-height: 400px;
+        }
+        
+        /* Custom style for ribbon */
+        .ribbon {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+        }
+
+        /* Options Styling (Yellow buttons with Red shadow) */
+        .quiz-option {
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            box-shadow: 0 4px 0 0 #D80000; 
+        }
+
+        .quiz-option:hover:not(.answered) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 0 #D80000;
+            background-color: #facc15; /* yellow-500 on hover */
+        }
+        
+        /* Disabled Nav button look */
+        .nav-disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Feedback colors */
+        .quiz-option.correct {
+            background-color: #38a169 !important; /* Tailwind green-600 */
+            color: white;
+            box-shadow: 0 4px 0 0 #1c4532;
+        }
+
+        .quiz-option.incorrect {
+            background-color: #e53e3e !important; /* Tailwind red-600 */
+            color: white;
+            box-shadow: 0 4px 0 0 #742a2a;
+        }
+
+        /* Styling for already answered button state */
+        .quiz-option.answered {
+            cursor: default;
+        }
+        
+        /* Persistent Promo Message Style (Smaller and White) */
+        .promo-message-style {
+            font-size: 1.25rem; /* text-xl */
+            font-weight: 900; /* font-black */
+            color: white; 
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+            animation: pulse 1.5s infinite; 
+            margin-top: 1rem; 
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen p-4">
+    <div id="root"></div>
+</body>
+</html>
